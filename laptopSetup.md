@@ -22,6 +22,7 @@ Install and/or Verify installation of Mac software required for development:
 * Install homebrew, use https://www.howtogeek.com/211541/homebrew-for-os-x-easily-installs-desktop-apps-and-terminal-utilities/
 * brew install wget
 * brew install git
+* brew install pyenv
 * get a copy of the sw-aws and sw-aws-role files and put them into your home directory.
 * once you install it, add the following to your .bashrc file:
 <pre>
