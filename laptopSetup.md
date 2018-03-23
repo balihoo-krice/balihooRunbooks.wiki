@@ -36,12 +36,17 @@ source ~/work/aws-shell-functions/sw-aws-role
 alias free="top -l 1 -s 0 | grep PhysMem"
 </pre>
 
-Pyenv - 
+
+Pyenv - see:  https://github.com/balihoo/blambda/blob/develop/README.md
+
+<pre>
 Virtualenv
 Pyenv install 3.6.1
 Pyenv install 2.7  (will pick up latest 2.7 version)
 Pyenv local 3.6.1
 pip install PyYAML  appdirs arrow beautifulsoup4 bingads boto3  botocore  certifi chardet checksumdir docutils enum34 future google-api-python-client httplib2 idna jmespath jsonschema oauth2client packaging pendulum pg8000 phonenumbers pyasn1 pyasn1-modules pylru pyparsing pysocks python-dateutil python-memcached python_memcached pytz pytzdata requests requests-file rsa s3fs s3transfer setuptools six suds-jurko tldextract tzlocal uritemplate urllib3 xmltodict
+</pre>
+
 For the list of setups in the below case, attempt to login to each of the URL’s and validate your credentials.  https://jira.office.balihoo.com/browse/HUB-1639
 Use remote desktop connection to login
 
